@@ -28,5 +28,9 @@
     "@stylistic/eslint-plugin": "^5.1.0",
     "eslint": "^10.1.0",
     "globals": "^17.4.0"
+  },
+  "overrides": {
+    "minimatch": "^11.0.3",
+    "katex": "^0.19.1"
   }
 }
